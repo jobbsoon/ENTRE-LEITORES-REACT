@@ -85,7 +85,10 @@ export default function Header({ paginaAtual, irParaPagina, abrirSidebarMobile, 
             <div className="dropdown__titulo">Notificações</div>
             {notificacoes.map((n, i) => (
               <div className="dropdown__item" key={i}>
-                <span className="badge-emoji">{n.icone}</span>
+                {(() => {
+                  const IconeComponente = n.icone;
+                  return IconeComponente ? <span className="badge-emoji"><IconeComponente /></span> : null;
+                })()}
                 <div>
                   <div className="dropdown__item-texto">
                     {n.destaque ? <><strong>{n.destaque}</strong> {n.texto.replace(n.destaque, '').trim()}</> : n.texto}

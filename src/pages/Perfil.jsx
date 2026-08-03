@@ -70,7 +70,12 @@ export default function Perfil() {
         <div className="conquistas-grid">
           {conquistas.slice(0, 3).map((c, i) => (
             <div className="conquista" key={i}>
-              <div className="conquista__icone">{c.icone}</div>
+              <div className="conquista__icone">
+                {(() => {
+                  const IconeComponente = c.icone;
+                  return IconeComponente ? <IconeComponente /> : null;
+                })()}
+              </div>
               <div className="conquista__titulo">{c.titulo}</div>
             </div>
           ))}

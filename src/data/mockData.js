@@ -1,5 +1,24 @@
-// Dados fictícios extraídos do index.html original — usados para popular os componentes React.
+import {
+  Home as HomeIcon,
+  Search as SearchIcon,
+  Group as GroupIcon,
+  MenuBook as BookIcon,
+  Forum as ForumIcon,
+  Favorite as FavoriteIcon,
+  EmojiEvents as TrophyIcon,
+  Notifications as NotificationsIcon,
+  Person as PersonIcon,
+  Settings as SettingsIcon,
+  Headphones as HeadphonesIcon,
+  ShoppingCart as ShoppingCartIcon,
+  PlayArrow as PlayIcon,
+  SendSharp as SendSharpIcon,
+  Edit as EditIcon,
+  AutoAwesome as SparkIcon,
+  LocalFireDepartment as FireIcon
+} from '@mui/icons-material';
 
+// Dados fictícios extraídos do index.html original — usados para popular os componentes React.
 export const postsIniciais = [
   {
     id: 'post-1',
@@ -38,9 +57,9 @@ export const postsIniciais = [
 ];
 
 export const plataformas = [
-  { icone: '🎧', titulo: 'Kindle', sub: 'Sua biblioteca Amazon' },
-  { icone: '🛒', titulo: 'Amazon', sub: 'Comprar novos livros' },
-  { icone: '▶', titulo: 'Google Play Livros', sub: 'Sincronizar leituras' },
+  { icone: HeadphonesIcon, titulo: 'Kindle', sub: 'Sua biblioteca Amazon' },
+  { icone: ShoppingCartIcon, titulo: 'Amazon', sub: 'Comprar novos livros' },
+  { icone: PlayIcon, titulo: 'Google Play Livros', sub: 'Sincronizar leituras' },
 ];
 
 export const ranking = [
@@ -59,9 +78,9 @@ export const livrosExplorar = [
 ];
 
 export const comunidades = [
-  { icone: '📖', cor: 'azul', membros: '1.240 membros', titulo: 'Clube Ficção Científica', desc: 'Discussões semanais sobre distopias, space opera e ficção especulativa.' },
-  { icone: '✒️', cor: 'amarelo', membros: '856 membros', titulo: 'Clássicos Brasileiros', desc: 'De Machado de Assis a Clarice Lispector, um clube dedicado à literatura nacional.' },
-  { icone: '🐉', cor: 'azul', membros: '2.310 membros', titulo: 'Fantasia Épica', desc: 'Sagas, reinos e magia — para fãs de mundos construídos com riqueza de detalhes.' },
+  { icone: BookIcon, cor: 'azul', membros: '1.240 membros', titulo: 'Clube Ficção Científica', desc: 'Discussões semanais sobre distopias, space opera e ficção especulativa.' },
+  { icone: EditIcon, cor: 'amarelo', membros: '856 membros', titulo: 'Clássicos Brasileiros', desc: 'De Machado de Assis a Clarice Lispector, um clube dedicado à literatura nacional.' },
+  { icone: SparkIcon, cor: 'azul', membros: '2.310 membros', titulo: 'Fantasia Épica', desc: 'Sagas, reinos e magia — para fãs de mundos construídos com riqueza de detalhes.' },
 ];
 
 export const biblioteca = [
@@ -84,10 +103,10 @@ export const abasBiblioteca = [
 ];
 
 export const lojasLivroDetalhe = [
-  { icone: '🛒', titulo: 'Amazon', sub: 'R$ 34,90' },
-  { icone: '🎧', titulo: 'Kindle', sub: 'R$ 19,90' },
-  { icone: '▶', titulo: 'Google Play Livros', sub: 'R$ 22,90' },
-  { icone: '🏛', titulo: 'Bibliotecas parceiras', sub: 'Empréstimo grátis' },
+  { icone: ShoppingCartIcon, titulo: 'Amazon', sub: 'R$ 34,90' },
+  { icone: HeadphonesIcon, titulo: 'Kindle', sub: 'R$ 19,90' },
+  { icone: PlayIcon, titulo: 'Google Play Livros', sub: 'R$ 22,90' },
+  { icone: BookIcon, titulo: 'Bibliotecas parceiras', sub: 'Empréstimo grátis' },
 ];
 
 export const discussoes = [
@@ -96,10 +115,10 @@ export const discussoes = [
 ];
 
 export const conquistas = [
-  { icone: '🏅', titulo: 'Leitor Voraz' },
-  { icone: '🔥', titulo: 'Sequência de 30 dias' },
-  { icone: '📚', titulo: '10 gêneros lidos' },
-  { icone: '✍️', titulo: 'Primeira resenha' },
+  { icone: TrophyIcon, titulo: 'Leitor Voraz' },
+  { icone: FireIcon, titulo: 'Sequência de 30 dias' },
+  { icone: BookIcon, titulo: '10 gêneros lidos' },
+  { icone: EditIcon, titulo: 'Primeira resenha' },
 ];
 
 export const eventos = [
@@ -108,9 +127,9 @@ export const eventos = [
 ];
 
 export const notificacoes = [
-  { icone: '❤', texto: 'Mariana Souza curtiu sua resenha', tempo: 'há 23 min', destaque: 'Mariana Souza' },
-  { icone: '💬', texto: 'Rafael Lima comentou na sua citação', tempo: 'há 1h', destaque: 'Rafael Lima' },
-  { icone: '🏆', texto: 'Você desbloqueou a conquista "Leitor Voraz"', tempo: 'há 5h', destaque: null },
+  { icone: FavoriteIcon, texto: 'Mariana Souza curtiu sua resenha', tempo: 'há 23 min', destaque: 'Mariana Souza' },
+  { icone: ForumIcon, texto: 'Rafael Lima comentou na sua citação', tempo: 'há 1h', destaque: 'Rafael Lima' },
+  { icone: TrophyIcon, texto: 'Você desbloqueou a conquista "Leitor Voraz"', tempo: 'há 5h', destaque: null },
 ];
 
 export const mensagens = [
@@ -141,18 +160,18 @@ export const abasPerfil = [
 ];
 
 export const itensMenu = [
-  { pagina: 'inicio', icone: '🏠', label: 'Início' },
-  { pagina: 'explorar', icone: '🔎', label: 'Explorar' },
-  { pagina: 'comunidades', icone: '👥', label: 'Comunidades' },
-  { pagina: 'biblioteca', icone: '📚', label: 'Biblioteca' },
-  { pagina: 'discussoes', icone: '💬', label: 'Discussões' },
-  { pagina: 'resenhas', icone: '📝', label: 'Resenhas' },
-  { pagina: 'favoritos', icone: '❤', label: 'Favoritos' },
-  { pagina: 'desafios', icone: '🏆', label: 'Desafios' },
-  { pagina: 'eventos', icone: '📅', label: 'Eventos' },
-  { pagina: 'notificacoes', icone: '🔔', label: 'Notificações', contador: 4 },
-  { pagina: 'perfil', icone: '👤', label: 'Perfil' },
-  { pagina: 'configuracoes', icone: '⚙', label: 'Configurações' },
+  { pagina: 'inicio', icone: HomeIcon, label: 'Início' },
+  { pagina: 'explorar', icone: SearchIcon, label: 'Explorar' },
+  { pagina: 'comunidades', icone: GroupIcon, label: 'Comunidades' },
+  { pagina: 'biblioteca', icone: BookIcon, label: 'Biblioteca' },
+  { pagina: 'discussoes', icone: ForumIcon, label: 'Discussões' },
+  { pagina: 'resenhas', icone: SendSharpIcon, label: 'Resenhas' },
+  { pagina: 'favoritos', icone: FavoriteIcon, label: 'Favoritos' },
+  { pagina: 'desafios', icone: TrophyIcon, label: 'Desafios' },
+  { pagina: 'eventos', icone: BookIcon, label: 'Eventos' },
+  { pagina: 'notificacoes', icone: NotificationsIcon, label: 'Notificações', contador: 4 },
+  { pagina: 'perfil', icone: PersonIcon, label: 'Perfil' },
+  { pagina: 'configuracoes', icone: SettingsIcon, label: 'Configurações' },
 ];
 
 export const canais = [

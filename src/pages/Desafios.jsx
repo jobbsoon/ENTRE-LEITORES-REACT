@@ -13,7 +13,12 @@ export default function Desafios() {
       <div className="conquistas-grid">
         {conquistas.map((c, i) => (
           <div className="conquista" key={i}>
-            <div className="conquista__icone">{c.icone}</div>
+            <div className="conquista__icone">
+              {(() => {
+                const IconeComponente = c.icone;
+                return IconeComponente ? <IconeComponente /> : null;
+              })()}
+            </div>
             <div className="conquista__titulo">{c.titulo}</div>
           </div>
         ))}

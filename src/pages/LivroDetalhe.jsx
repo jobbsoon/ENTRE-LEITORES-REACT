@@ -44,7 +44,12 @@ export default function LivroDetalhe({ livro }) {
       <div className="lojas-grid">
         {lojasLivroDetalhe.map((loja, i) => (
           <div className="item-plataforma widget" style={{ margin: 0 }} key={i}>
-            <div className="item-plataforma__icone">{loja.icone}</div>
+            <div className="item-plataforma__icone">
+              {(() => {
+                const IconeComponente = loja.icone;
+                return IconeComponente ? <IconeComponente /> : null;
+              })()}
+            </div>
             <div><div className="item-plataforma__titulo">{loja.titulo}</div><div className="item-plataforma__sub">{loja.sub}</div></div>
           </div>
         ))}
