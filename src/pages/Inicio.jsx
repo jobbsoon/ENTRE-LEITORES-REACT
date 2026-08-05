@@ -99,7 +99,12 @@ export default function Inicio({ aoAbrirLivro }) {
           <div className="lista-plataformas">
             {plataformas.map((p, i) => (
               <div className="item-plataforma" key={i}>
-                <div className="item-plataforma__icone">{p.icone}</div>
+                <div className="item-plataforma__icone">
+                  {(() => {
+                    const IconeComponente = p.icone;
+                    return IconeComponente ? <IconeComponente /> : null;
+                  })()}
+                </div>
                 <div><div className="item-plataforma__titulo">{p.titulo}</div><div className="item-plataforma__sub">{p.sub}</div></div>
                 <span className="item-plataforma__seta">›</span>
               </div>

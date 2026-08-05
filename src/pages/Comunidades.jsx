@@ -14,7 +14,12 @@ export default function Comunidades() {
         {comunidades.map((c, i) => (
           <div className="cartao-mini" key={i}>
             <div className="cartao-mini__topo">
-              <div className={`cartao-mini__icone cartao-mini__icone--${c.cor}`}>{c.icone}</div>
+              <div className={`cartao-mini__icone cartao-mini__icone--${c.cor}`}>
+                {(() => {
+                  const IconeComponente = c.icone;
+                  return IconeComponente ? <IconeComponente /> : null;
+                })()}
+              </div>
               <span className="cartao-mini__valor">{c.membros}</span>
             </div>
             <div className="cartao-mini__titulo">{c.titulo}</div>

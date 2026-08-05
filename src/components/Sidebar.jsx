@@ -19,7 +19,10 @@ export default function Sidebar({ paginaAtual, irParaPagina, recolhida, alternar
               className={`sidebar__item${paginaAtual === item.pagina ? ' ativo' : ''}`}
               onClick={() => irParaPagina(item.pagina)}
             >
-              <span className="sidebar__icone">{item.icone}</span>
+              {(() => {
+                const IconeComponente = item.icone;
+                return IconeComponente ? <span className="sidebar__icone"><IconeComponente /></span> : null;
+              })()}
               <span className="item-texto">{item.label}</span>
               {item.contador && <span className="sidebar__contador">{item.contador}</span>}
             </button>

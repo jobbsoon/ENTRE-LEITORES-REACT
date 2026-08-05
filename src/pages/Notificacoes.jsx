@@ -7,7 +7,10 @@ export default function Notificacoes() {
       <div className="widget">
         {notificacoes.map((n, i) => (
           <div className="dropdown__item" key={i}>
-            <span className="badge-emoji">{n.icone}</span>
+            {(() => {
+              const IconeComponente = n.icone;
+              return IconeComponente ? <span className="badge-emoji"><IconeComponente /></span> : null;
+            })()}
             <div className="dropdown__item-texto">
               {n.destaque ? <><strong>{n.destaque}</strong> {n.texto.replace(n.destaque, '').trim()}</> : n.texto}
               <div className="dropdown__item-tempo">{n.tempo}</div>
